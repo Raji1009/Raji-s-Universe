@@ -2,10 +2,10 @@
 
 A pastel-blue personal productivity app starter built with React + Vite.
 
-## Open in Google Antigravity
+## Open in Any IDE
 
 1. Extract this ZIP file.
-2. Open Google Antigravity.
+2. Open IDE.
 3. Choose **Open Folder** and select the extracted `rajis_universe` folder.
 4. Open the built-in terminal.
 5. Run:
@@ -37,6 +37,6 @@ npm run dev
 - Browser notifications and background reminders are not implemented in this starter. Use phone/calendar reminders for reliable water, meal and bedtime alerts.
 - You can ask Antigravity to extend the app. Make a backup using **Export backup** before substantial changes.
 
-## Suggested next Antigravity prompt
+## Suggested next prompt
 
 "Inspect this existing React app before changing anything. Keep the current blue aesthetic and working features. Add a proper daily schedule editor, assignment deadline sorting, daily DSA time-session logging, and optional browser notification permission. Do not add paid APIs, cloud services, or billing. Test the app with `npm run build` and fix all errors."
